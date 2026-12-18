@@ -14,7 +14,7 @@ export default function Navbar() {
     <header className="navbar">
       <div className="navbar-inner">
         <Link to="/" className="brand">
-          ✈️ Trip Splitter
+          ✈️ Eight Wonders-Trip Splitter பயணச் செலவுக் கணக்கீடு
         </Link>
         {user && (
           <div className="row">
